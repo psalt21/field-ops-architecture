@@ -1,0 +1,21 @@
+{
+  "name": "field-ops-architecture",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Clean-room architecture, synthetic product views, and four tested TypeScript patterns for a multi-role B2B field-operations platform.",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.0"
+  }
+}
