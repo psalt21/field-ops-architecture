@@ -2,9 +2,9 @@
 
 [![CI](https://github.com/psalt21/field-ops-architecture/actions/workflows/ci.yml/badge.svg)](https://github.com/psalt21/field-ops-architecture/actions/workflows/ci.yml)
 
-**A reference architecture for a multi-role B2B field-operations platform: the kind of system that coordinates multi-site, multi-unit installation projects across mobile field crews, project managers, accounting, and leadership.** It covers system design, product UX, and four core domain patterns as real, strict, tested TypeScript.
+**Production-proven architecture patterns for a multi-role B2B field-operations platform — coordinating multi-site, multi-unit installation projects across mobile field crews, project managers, accounting, and leadership.** Built with the same spec-first, gate-enforced delivery system documented in my [Engineering Delivery Playbook](https://github.com/psalt21/engineering-delivery-playbook), this showcase walks through the system design, mobile/desktop UX, and four core domain patterns as strict, tested TypeScript.
 
-> **Clean-room by design.** Every line of code, every diagram, and every screen here was written from scratch from general field-operations engineering principles. The brand (*Harborline Field Ops*), properties, people, and numbers are fictional. No proprietary code, schema, or data from any employer or client is included.
+> **Clean-room showcase.** The patterns here reflect real production lessons from shipping multi-role field-operations software, but every line of code, every diagram, and every screen in this repo was written fresh from scratch. The brand (*Harborline Field Ops*), properties, people, and figures are fictional — no proprietary employer or client code, schema, or data is included.
 
 ## The problem
 
